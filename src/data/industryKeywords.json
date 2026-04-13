@@ -1,0 +1,5 @@
+{
+  "technology": ["Python", "JavaScript", "React", "AWS", "Docker", "Node.js", "TypeScript", "Agile", "REST API", "SQL", "Git", "Kubernetes"],
+  "business": ["Leadership", "Project Management", "Analytics", "Strategy", "KPIs", "B2B", "Cross-functional", "Revenue", "Budgeting", "Scrum"],
+  "soft_skills": ["Communication", "Teamwork", "Problem-Solving", "Mentoring", "Adaptability", "Time Management", "Critical Thinking"]
+}
